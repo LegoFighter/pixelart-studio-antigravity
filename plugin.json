@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pixelart-studio",
+  "displayName": "pixelart.studio",
+  "version": "1.0.0",
+  "description": "Say which pixel art game you want and watch it being built. It runs in your browser at once, and you can play it, change it and share it.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Make a small game about a lighthouse keeper in the fog.",
+    "Draw a knight who walks, runs and attacks, as sprites.",
+    "Find me a cozy game to play on pixelart.studio."
+  ],
+  "author": {
+    "name": "Michal Augustyn Bilinski",
+    "email": "support@pixelart.studio",
+    "url": "https://pixelart.studio"
+  },
+  "homepage": "https://pixelart.studio",
+  "repository": "https://github.com/LegoFighter/pixelart-studio-antigravity",
+  "license": "Unlicense",
+  "keywords": ["pixel-art", "games", "game-maker", "sprites", "animation"]
+}
